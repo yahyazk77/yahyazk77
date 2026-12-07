@@ -77,7 +77,6 @@
 
 ---
 
-## Technical Expertise
 
 
 ## Technical Expertise
