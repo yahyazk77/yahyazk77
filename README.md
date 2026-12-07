@@ -1,23 +1,30 @@
 
 <div align="center">
 
+
+<div align="center">
+
 # YAHYA.
 
 ### AI & FULL STACK DEVELOPER
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=17&duration=3500&pause=1400&color=A3E6C4&center=true&vCenter=true&width=520&lines=Building+intelligent+digital+experiences.;Engineering+ideas+into+real+products.;Exploring+AI+and+modern+software." alt="Introduction animation"/>
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=650&lines=Building+intelligent+digital+experiences;Turning+ideas+into+real+products;AI+%C2%B7+Web+%C2%B7+Desktop+Engineering" alt="Animated introduction" />
+</p>
 
-<br/>
+<p>
+  I build thoughtful software at the intersection of<br/>
+  <strong>Artificial Intelligence, Engineering and Creativity.</strong>
+</p>
 
-I build thoughtful software experiences at the intersection of  
-**Artificial Intelligence, Engineering and Creativity.**
-
-<br/>
-
-[GitHub](https://github.com/yahyazk77) &nbsp;·&nbsp;
-[Repositories](https://github.com/yahyazk77?tab=repositories)
+<p>
+  <a href="https://github.com/yahyazk77?tab=repositories">EXPLORE MY WORK</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/yahyazk77">GITHUB PROFILE</a>
+</p>
 
 </div>
+
 
 ---
 
