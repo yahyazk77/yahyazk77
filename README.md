@@ -1,33 +1,27 @@
 
 <div align="center">
 
-
-<div align="center">
-
 # YAHYA.
 
 ### AI & FULL STACK DEVELOPER
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=650&lines=Building+intelligent+digital+experiences;Turning+ideas+into+real+products;AI+%C2%B7+Web+%C2%B7+Desktop+Engineering" alt="Animated introduction" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=34D399&center=true&vCenter=true&width=700&lines=Building+intelligent+digital+experiences;Turning+ideas+into+real+products;AI+%C2%B7+Web+%C2%B7+Desktop+Engineering" alt="Animated introduction" />
 
-<p>
-  I build thoughtful software at the intersection of<br/>
-  <strong>Artificial Intelligence, Engineering and Creativity.</strong>
-</p>
+<br/>
 
-<p>
-  <a href="https://github.com/yahyazk77?tab=repositories">EXPLORE MY WORK</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/yahyazk77">GITHUB PROFILE</a>
-</p>
+I build thoughtful software at the intersection of
+
+**Artificial Intelligence, Engineering and Creativity.**
+
+<br/>
+
+<a href="https://github.com/yahyazk77?tab=repositories">EXPLORE MY WORK</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/yahyazk77">GITHUB PROFILE</a>
 
 </div>
 
-
 ---
-
 
 ## About
 
@@ -47,37 +41,41 @@
   <strong>IMPROVE</strong> every day
 </p>
 
-
-
+---
 
 ## Selected Work
 
 <table>
   <tr>
-    <td width="50%">
-      <h3>Fixly AI</h3>
-      <p>AI-powered platform designed to understand problems and deliver practical solutions.</p>
-      <a href="https://github.com/yahyazk77/fixly-ai">Explore Repository →</a>
+    <td width="50%" valign="top">
+      <h3>01 / Fixly AI</h3>
+      <p>
+        An AI-powered platform designed to understand real-world problems
+        and provide practical solutions.
+      </p>
+      <a href="https://github.com/yahyazk77/fixly-ai">VIEW PROJECT →</a>
     </td>
-    <td width="50%">
-      <h3>Yahya Web</h3>
-      <p>Web development project focused on building modern digital experiences.</p>
-      <a href="https://github.com/yahyazk77/yahyaweb">Explore Repository →</a>
+    <td width="50%" valign="top">
+      <h3>02 / Yahya Web</h3>
+      <p>
+        A web development project focused on building modern
+        and engaging digital experiences.
+      </p>
+      <a href="https://github.com/yahyazk77/yahyaweb">VIEW PROJECT →</a>
     </td>
   </tr>
 </table>
 
+---
 
-### Other explorations
+## Other Explorations
 
-| Project | Direction |
-|---|---|
+| Project | Focus |
+|:--|:--|
 | SpotWave | Desktop music experience |
 | JARVIS | AI-powered Windows assistant |
 
 ---
-
-
 
 ## Technical Expertise
 
@@ -101,24 +99,7 @@
   </tr>
 </table>
 
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML CSS JavaScript"/>
-
-**FRAMEWORKS & RUNTIME**
-
-<img src="https://skillicons.dev/icons?i=vue,quasar,nodejs,electron&theme=dark" alt="Vue Quasar Node Electron"/>
-
-**TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git GitHub VS Code"/>
-
-</div>
-
 ---
-
-
 
 ## GitHub Activity
 
@@ -128,10 +109,13 @@
 
 <p align="center">
   <a href="https://github.com/yahyazk77?tab=repositories">
-    Explore my repositories →
+    EXPLORE ALL REPOSITORIES →
   </a>
 </p>
 
+---
+
+<div align="center">
 
 ### THINK CLEARLY. BUILD MEANINGFULLY.
 
@@ -139,6 +123,6 @@
 
 <br/>
 
-<sub>YAHYA · AI & FULL STACK DEVELOPER</sub>
+<sub>YAHYA. · AI & FULL STACK DEVELOPER</sub>
 
 </div>
