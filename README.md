@@ -85,19 +85,19 @@ My interests include AI-powered applications, full-stack engineering, desktop so
 
 ## GitHub Activity
 
-<div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=yahyazk77&show_icons=true&hide_border=true&bg_color=101419&title_color=A3E6C4&icon_color=A3E6C4&text_color=D1D5DB&rank_icon=github" alt="GitHub statistics"/>
+## GitHub Activity
 
-<br/>
+<p align="center">
+  Building, experimenting and improving through real projects.
+</p>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yahyazk77&bg_color=101419&color=A3E6C4&line=6EBE99&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity"/>
+<p align="center">
+  <a href="https://github.com/yahyazk77?tab=repositories">
+    Explore my repositories →
+  </a>
+</p>
 
-</div>
-
----
-
-<div align="center">
 
 ### THINK CLEARLY. BUILD MEANINGFULLY.
 
