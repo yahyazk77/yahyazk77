@@ -1,74 +1,77 @@
 
 <div align="center">
 
-# YAHYA.
-
-### AI & FULL STACK DEVELOPER
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=34D399&center=true&vCenter=true&width=700&lines=Building+intelligent+digital+experiences;Turning+ideas+into+real+products;AI+%C2%B7+Web+%C2%B7+Desktop+Engineering" alt="Animated introduction" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:243B70,100:9B59B6&height=180&section=header&text=YAHYA&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=AI%20%26%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=72&descColor=FFFFFF" width="100%" />
 
 <br/>
 
-I build thoughtful software at the intersection of
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=B78CFF&center=true&vCenter=true&width=650&lines=Turning+ideas+into+real+products;Building+intelligent+digital+experiences;Exploring+AI+and+modern+software" alt="Typing introduction" />
 
-**Artificial Intelligence, Engineering and Creativity.**
+<br/><br/>
 
-<br/>
-
-<a href="https://github.com/yahyazk77?tab=repositories">EXPLORE MY WORK</a>
-&nbsp; · &nbsp;
-<a href="https://github.com/yahyazk77">GITHUB PROFILE</a>
+<a href="https://github.com/yahyazk77">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/yahyazk77?tab=repositories">
+<img src="https://img.shields.io/badge/PORTFOLIO-6C45A8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## About
+## About Me
 
-<p align="center">
-  I'm an AI & Full Stack Developer focused on creating useful,<br/>
-  modern and intelligent digital products.
+I'm **Yahya**, an AI & Full Stack Developer interested in building useful, modern and intelligent digital products.
+
+I enjoy turning ideas into practical software experiences through artificial intelligence, web engineering and desktop applications.
+
+- Building AI-powered applications.
+- Developing modern web experiences.
+- Exploring desktop software and automation.
+- Learning, experimenting and improving continuously.
+
+---
+
+## Tech Stack
+
+**Languages**
+
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 </p>
 
-<p align="center">
-  My work brings together AI-powered applications, full-stack engineering,<br/>
-  desktop software and creative problem-solving.
+**Frameworks & Runtime**
+
+<p>
+<img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D"/>
+<img src="https://img.shields.io/badge/Quasar-1976D2?style=for-the-badge&logo=quasar&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white"/>
 </p>
 
-<p align="center">
-  <strong>BUILD</strong> meaningful products &nbsp;·&nbsp;
-  <strong>EXPLORE</strong> new technologies &nbsp;·&nbsp;
-  <strong>IMPROVE</strong> every day
+**Tools & Platforms**
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 </p>
 
 ---
 
-## Selected Work
+## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 / Fixly AI</h3>
-      <p>
-        An AI-powered platform designed to understand real-world problems
-        and provide practical solutions.
-      </p>
-      <a href="https://github.com/yahyazk77/fixly-ai">VIEW PROJECT →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 / Yahya Web</h3>
-      <p>
-        A web development project focused on building modern
-        and engaging digital experiences.
-      </p>
-      <a href="https://github.com/yahyazk77/yahyaweb">VIEW PROJECT →</a>
-    </td>
-  </tr>
-</table>
+| Project | Description | |
+|:--|:--|:--:|
+| **Fixly AI** | AI-powered platform designed to understand problems and provide practical solutions. | [View](https://github.com/yahyazk77/fixly-ai) |
+| **Yahya Web** | Web development project focused on modern digital experiences. | [View](https://github.com/yahyazk77/yahyaweb) |
 
 ---
 
-## Other Explorations
+## Other Projects & Explorations
 
 | Project | Focus |
 |:--|:--|
@@ -77,52 +80,34 @@ I build thoughtful software at the intersection of
 
 ---
 
-## Technical Expertise
+## GitHub Statistics
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <strong>LANGUAGES</strong>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML CSS JavaScript"/>
-    </td>
-    <td align="center" width="33%">
-      <strong>FRAMEWORKS & RUNTIME</strong>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=vue,quasar,nodejs,electron&theme=dark" alt="Vue Quasar Node Electron"/>
-    </td>
-    <td align="center" width="33%">
-      <strong>TOOLS</strong>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git GitHub VS Code"/>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yahyazk77&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B78CFF&icon_color=9B59B6&text_color=FFFFFF&rank_icon=github" />
 
-## GitHub Activity
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yahyazk77&layout=compact&hide_border=true&bg_color=0D1117&title_color=B78CFF&text_color=FFFFFF" />
 
-<p align="center">
-  Building, experimenting and improving through real projects.
-</p>
+<br/><br/>
 
-<p align="center">
-  <a href="https://github.com/yahyazk77?tab=repositories">
-    EXPLORE ALL REPOSITORIES →
-  </a>
-</p>
+<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=yahyazk77&theme=transparent&hide_border=true&ring=B78CFF&fire=9B59B6&currStreakLabel=B78CFF" />
+
+</div>
 
 ---
 
 <div align="center">
 
-### THINK CLEARLY. BUILD MEANINGFULLY.
+### LET'S BUILD SOMETHING GREAT TOGETHER.
 
-*Good software is not just written. It is thoughtfully engineered.*
+<a href="https://github.com/yahyazk77?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-6C45A8?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<br/>
+<br/><br/>
 
-<sub>YAHYA. · AI & FULL STACK DEVELOPER</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9B59B6,100:243B70&height=90&section=footer" width="100%" />
+
+<sub>YAHYA · AI & FULL STACK DEVELOPER</sub>
 
 </div>
