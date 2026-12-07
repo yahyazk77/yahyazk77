@@ -28,18 +28,25 @@
 
 ---
 
+
 ## About
 
-I'm Yahya, an AI & Full Stack Developer focused on creating useful, modern and intelligent digital products.
+<p align="center">
+  I'm an AI & Full Stack Developer focused on creating useful,<br/>
+  modern and intelligent digital products.
+</p>
 
-My interests include AI-powered applications, full-stack engineering, desktop software and exploring new ways to solve real-world problems through technology.
+<p align="center">
+  My work brings together AI-powered applications, full-stack engineering,<br/>
+  desktop software and creative problem-solving.
+</p>
 
-- Building practical software products.
-- Exploring artificial intelligence and automation.
-- Developing modern web and desktop applications.
-- Constantly learning, experimenting and improving.
+<p align="center">
+  <strong>BUILD</strong> meaningful products &nbsp;·&nbsp;
+  <strong>EXPLORE</strong> new technologies &nbsp;·&nbsp;
+  <strong>IMPROVE</strong> every day
+</p>
 
----
 
 
 
