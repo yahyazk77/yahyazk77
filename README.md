@@ -1,7 +1,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:243B70,100:9B59B6&height=180&section=header&text=YAHYA&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=AI%20%26%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=72&descColor=FFFFFF" width="100%" />
 
 <br/>
 
