@@ -1,58 +1,74 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yahyazk77/yahyazk77/main/yahya-digital-dimension.gif" width="100%" alt="Yahya Digital Dimension animated universe"/>
-
-<br/>
-
-# Y A H Y A
+# YAHYA.
 
 ### AI & FULL STACK DEVELOPER
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=67E8F9&center=true&vCenter=true&width=600&lines=Engineering+Digital+Experiences;Building+Intelligent+Applications;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Reality" alt="Animated developer introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=17&duration=3500&pause=1400&color=A3E6C4&center=true&vCenter=true&width=520&lines=Building+intelligent+digital+experiences.;Engineering+ideas+into+real+products.;Exploring+AI+and+modern+software." alt="Introduction animation"/>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=67E8F9)](https://github.com/yahyazk77)
-[![Repositories](https://img.shields.io/badge/Explore-Projects-111827?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/yahyazk77?tab=repositories)
+I build thoughtful software experiences at the intersection of  
+**Artificial Intelligence, Engineering and Creativity.**
+
+<br/>
+
+[GitHub](https://github.com/yahyazk77) &nbsp;·&nbsp;
+[Repositories](https://github.com/yahyazk77?tab=repositories)
 
 </div>
 
 ---
 
-<div align="center">
+## About
 
-## 01 — THE DEVELOPER
+I'm Yahya, an AI & Full Stack Developer focused on creating useful, modern and intelligent digital products.
 
-**Not just writing code. Building experiences.**
+My interests include AI-powered applications, full-stack engineering, desktop software and exploring new ways to solve real-world problems through technology.
 
-</div>
-
-I'm Yahya, an AI & Full Stack Developer interested in creating modern applications, intelligent systems and useful digital products.
-
-- 🤖 Exploring Artificial Intelligence.
-- 💻 Building modern web applications.
-- ⚡ Developing desktop software.
-- 🚀 Turning ideas into real-world products.
-- 🌱 Learning something new every day.
+- Building practical software products.
+- Exploring artificial intelligence and automation.
+- Developing modern web and desktop applications.
+- Constantly learning, experimenting and improving.
 
 ---
 
+## Selected Work
+
 <div align="center">
 
-## 02 — MY TECHNOLOGY UNIVERSE
+<a href="https://github.com/yahyazk77/fixly-ai">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=yahyazk77&repo=fixly-ai&hide_border=true&bg_color=101419&title_color=A3E6C4&text_color=D1D5DB&icon_color=A3E6C4" width="49%" alt="Fixly AI"/>
+</a>
+<a href="https://github.com/yahyazk77/yahyaweb">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=yahyazk77&repo=yahyaweb&hide_border=true&bg_color=101419&title_color=A3E6C4&text_color=D1D5DB&icon_color=A3E6C4" width="49%" alt="Yahya Web"/>
+</a>
 
-**Tools I use to bring ideas to life.**
+</div>
 
-### LANGUAGES
+### Other explorations
+
+| Project | Direction |
+|---|---|
+| SpotWave | Desktop music experience |
+| JARVIS | AI-powered Windows assistant |
+
+---
+
+## Technical Expertise
+
+<div align="center">
+
+**LANGUAGES**
 
 <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML CSS JavaScript"/>
 
-### FRAMEWORKS & PLATFORMS
+**FRAMEWORKS & RUNTIME**
 
 <img src="https://skillicons.dev/icons?i=vue,quasar,nodejs,electron&theme=dark" alt="Vue Quasar Node Electron"/>
 
-### DEVELOPMENT TOOLS
+**TOOLS**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git GitHub VS Code"/>
 
@@ -60,49 +76,15 @@ I'm Yahya, an AI & Full Stack Developer interested in creating modern applicatio
 
 ---
 
-<div align="center">
-
-## 03 — SELECTED PROJECTS
-
-*Ideas transformed into digital products.*
-
-</div>
+## GitHub Activity
 
 <div align="center">
 
-<a href="https://github.com/yahyazk77/fixly-ai">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=yahyazk77&repo=fixly-ai&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=A78BFA" alt="Fixly AI repository"/>
-</a>
-
-<a href="https://github.com/yahyazk77/yahyaweb">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=yahyazk77&repo=yahyaweb&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=A78BFA" alt="Yahya Web repository"/>
-</a>
-
-</div>
-
-### CURRENTLY DEVELOPING
-
-| Project | Focus |
-|---|---|
-| JARVIS | AI-powered Windows assistant |
-| SpotWave | Desktop music application |
-| Fixly AI | AI-powered problem-solving |
-
----
-
-<div align="center">
-
-## 04 — GITHUB ANALYTICS
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=yahyazk77&show_icons=true&hide_border=true&bg_color=00000000&title_color=67E8F9&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=yahyazk77&show_icons=true&hide_border=true&bg_color=101419&title_color=A3E6C4&icon_color=A3E6C4&text_color=D1D5DB&rank_icon=github" alt="GitHub statistics"/>
 
 <br/>
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yahyazk77&layout=compact&hide_border=true&bg_color=00000000&title_color=67E8F9&text_color=C9D1D9" alt="Most used languages"/>
-
-<br/>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=yahyazk77&theme=transparent&hide_border=true&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yahyazk77&bg_color=101419&color=A3E6C4&line=6EBE99&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity"/>
 
 </div>
 
@@ -110,24 +92,12 @@ I'm Yahya, an AI & Full Stack Developer interested in creating modern applicatio
 
 <div align="center">
 
-## 05 — MY CONTRIBUTION JOURNEY
+### THINK CLEARLY. BUILD MEANINGFULLY.
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yahyazk77&bg_color=00000000&color=67E8F9&line=A78BFA&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph"/>
-
----
-
-## 06 — BEYOND THE CODE
-
-### THINK DIFFERENTLY. BUILD FEARLESSLY.
-
-*The best way to predict the future is to build it.*
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Imagine+%E2%86%92+Create;Learn+%E2%86%92+Build;Innovate+%E2%86%92+Repeat" alt="Developer philosophy"/>
+*Good software is not just written. It is thoughtfully engineered.*
 
 <br/>
 
-**THANK YOU FOR EXPLORING MY DIGITAL WORLD.**
-
-[![Follow on GitHub](https://img.shields.io/badge/Follow%20My%20Journey-181717?style=for-the-badge&logo=github&logoColor=67E8F9)](https://github.com/yahyazk77)
+<sub>YAHYA · AI & FULL STACK DEVELOPER</sub>
 
 </div>
