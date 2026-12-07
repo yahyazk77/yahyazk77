@@ -83,7 +83,6 @@ My interests include AI-powered applications, full-stack engineering, desktop so
 
 ---
 
-## GitHub Activity
 
 
 ## GitHub Activity
