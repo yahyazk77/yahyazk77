@@ -79,7 +79,29 @@
 
 ## Technical Expertise
 
-<div align="center">
+
+## Technical Expertise
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <strong>LANGUAGES</strong>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML CSS JavaScript"/>
+    </td>
+    <td align="center" width="33%">
+      <strong>FRAMEWORKS & RUNTIME</strong>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=vue,quasar,nodejs,electron&theme=dark" alt="Vue Quasar Node Electron"/>
+    </td>
+    <td align="center" width="33%">
+      <strong>TOOLS</strong>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git GitHub VS Code"/>
+    </td>
+  </tr>
+</table>
+
 
 **LANGUAGES**
 
