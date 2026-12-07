@@ -34,18 +34,25 @@ My interests include AI-powered applications, full-stack engineering, desktop so
 
 ---
 
+
+
 ## Selected Work
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%">
+      <h3>Fixly AI</h3>
+      <p>AI-powered platform designed to understand problems and deliver practical solutions.</p>
+      <a href="https://github.com/yahyazk77/fixly-ai">Explore Repository →</a>
+    </td>
+    <td width="50%">
+      <h3>Yahya Web</h3>
+      <p>Web development project focused on building modern digital experiences.</p>
+      <a href="https://github.com/yahyazk77/yahyaweb">Explore Repository →</a>
+    </td>
+  </tr>
+</table>
 
-<a href="https://github.com/yahyazk77/fixly-ai">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=yahyazk77&repo=fixly-ai&hide_border=true&bg_color=101419&title_color=A3E6C4&text_color=D1D5DB&icon_color=A3E6C4" width="49%" alt="Fixly AI"/>
-</a>
-<a href="https://github.com/yahyazk77/yahyaweb">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=yahyazk77&repo=yahyaweb&hide_border=true&bg_color=101419&title_color=A3E6C4&text_color=D1D5DB&icon_color=A3E6C4" width="49%" alt="Yahya Web"/>
-</a>
-
-</div>
 
 ### Other explorations
 
