@@ -1,6 +1,11 @@
 
+
+
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&amp;weight=700&amp;size=56&amp;duration=3000&amp;pause=1200&amp;color=39FF88&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=100&amp;lines=YAHYA" alt="YAHYA Animated Name" />
+
+</div>
 
 <br/>
 
